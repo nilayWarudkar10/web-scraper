@@ -1,6 +1,6 @@
 from bs4 import BeautifulSoup
 
-def cleanHtml(html):
+def clean_html(html):
     
     soup = BeautifulSoup(html, "html.parser")
 

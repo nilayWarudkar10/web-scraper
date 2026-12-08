@@ -1,6 +1,6 @@
 import httpx
 
-def getWebsite(url):
+def fetch_website(url):
 
     try:
         response = httpx.get(
